@@ -1,7 +1,7 @@
 url: https://compliward.vercel.app/api/internal/alerts/run
 status: up
 code: 401
-responseTime: 618
-lastUpdated: 2026-12-23T03:02:54.238Z
+responseTime: 561
+lastUpdated: 2026-12-24T02:59:42.860Z
 startTime: 2026-07-06T09:46:55.116Z
 generator: Upptime <https://github.com/upptime/upptime>
